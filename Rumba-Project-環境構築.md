@@ -44,7 +44,7 @@ https://qiita.com/k-koh/items/d99ab9b0964c7f994cf1
 https://symfoware.blog.fc2.com/blog-entry-2230.html  
 https://www.henjins-toolbox.tech/entry/install-ArduinoIDE1.8.9
 
-# rosserialインストール
+# Arduino IDEにrosserialインストール
 ```
 sudo apt-get install ros-melodic-rosserial-arduino
 ```
