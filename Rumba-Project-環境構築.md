@@ -59,3 +59,9 @@ rosrun rosserial_arduino make_libraries.py .
 ```
 
 # Arduino rosserial テスト
+```
+sudo chmod a+rw /dev/ttyACM0
+```
+```
+rosrun rosserial_python serial_node.py /dev/ttyACM0 _baud:=115200
+```
