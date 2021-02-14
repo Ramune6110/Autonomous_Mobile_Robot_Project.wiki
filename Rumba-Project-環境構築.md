@@ -57,3 +57,5 @@ cd arduino-1.8.13/libraries/
 ```
 rosrun rosserial_arduino make_libraries.py .
 ```
+
+# Arduino rosserial テスト
