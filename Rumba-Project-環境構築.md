@@ -12,3 +12,21 @@ https://marginalia.hatenablog.com/entry/2019/07/03/133854
 https://github.com/MMM-lab/TUKUBA_2021/wiki/ROS%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89
 
 # catkin_wsの作成
+```
+mkdir -p ~/catkin_ws/src
+```
+```
+cd ~/catkin_ws/src
+```
+```
+catkin_init_workspace
+```
+```
+cd ~/catkin_ws/
+```
+```
+catkin_make
+```
+```
+source ~/devel/setup.bash
+```
