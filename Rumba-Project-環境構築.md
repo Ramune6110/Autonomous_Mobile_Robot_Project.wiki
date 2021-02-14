@@ -38,3 +38,8 @@ export SVGA_VGPU10=0
 
 [Err] [REST.cc:205] Error in REST request during startup gazebo  
 https://qiita.com/k-koh/items/d99ab9b0964c7f994cf1
+
+# Arduino IDEのインストール
+以下2つのURLを参考にインストールを行う  
+https://symfoware.blog.fc2.com/blog-entry-2230.html  
+https://www.henjins-toolbox.tech/entry/install-ArduinoIDE1.8.9
