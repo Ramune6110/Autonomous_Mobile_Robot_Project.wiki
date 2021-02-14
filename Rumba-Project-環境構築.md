@@ -1,4 +1,8 @@
 # VMwareにROSの環境を構築
 
 以下のURLを参考に導入を行う  
-https://github.com/MMM-lab/TUKUBA_2021/wiki/VMware%E4%B8%8A%E3%81%ABubuntu%E3%81%A8ROS%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89
+https://github.com/MMM-lab/TUKUBA_2021/wiki/VMware%E4%B8%8A%E3%81%ABubuntu%E3%81%A8ROS%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89 
+
+たまに以下のようなエラーが出るがコマンドで対処できる  
+E: ロック /var/lib/dpkg/lock-frontend が取得できませんでした - open (11: リソースが一時的に利用できません)  
+https://marginalia.hatenablog.com/entry/2019/07/03/133854
