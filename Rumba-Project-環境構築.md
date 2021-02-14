@@ -30,3 +30,11 @@ catkin_make
 ```
 source devel/setup.bash
 ```
+# VMware上でのgazebo環境
+.bashrcに以下を書き込む  
+```
+export SVGA_VGPU10=0
+```
+
+[Err] [REST.cc:205] Error in REST request during startup gazebo  
+https://qiita.com/k-koh/items/d99ab9b0964c7f994cf1
