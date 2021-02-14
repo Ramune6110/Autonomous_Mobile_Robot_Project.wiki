@@ -10,3 +10,5 @@ https://marginalia.hatenablog.com/entry/2019/07/03/133854
 # Navigation_Stackに必要なパッケージのインストール
 以下のURLのコマンドを順に打つ  
 https://github.com/MMM-lab/TUKUBA_2021/wiki/ROS%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89
+
+# catkin_wsの作成
