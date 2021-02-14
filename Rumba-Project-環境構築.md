@@ -51,3 +51,9 @@ sudo apt-get install ros-melodic-rosserial-arduino
 ```
 sudo apt-get install ros-melodic-rosserial
 ```
+```
+cd arduino-1.8.13/libraries/
+```
+```
+rosrun rosserial_arduino make_libraries.py .
+```
