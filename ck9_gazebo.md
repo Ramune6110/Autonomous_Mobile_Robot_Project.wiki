@@ -7,3 +7,7 @@ roslaunch ck9_gazebo ck9_gazebo.launch
 ```
 rosrun 2D_Navigation_Stack key_teleop.py
 ```
+navigation-stackは以下のコマンドで起動
+```
+roslaunch ck9_navigation ck9_navigation.launch
+```
