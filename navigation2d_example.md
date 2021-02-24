@@ -10,5 +10,5 @@ $ roslaunch navigation2d_example move_base.launch
 $ roslaunch rplidar_ros rplidar.launch
 ```
 ```
-$ rosrun rosserial /dev/ttyACM0
+$ rosrun rosserial_python serial_node.py /dev/ttyACM0
 ```
